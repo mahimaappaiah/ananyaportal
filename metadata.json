@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Captive Portal",
+  "description": "Premium, highly optimized ESP32-compatible WiFi captive portal page for AXIONIX with interactive real-time visual styling, form validation, custom branding configurator, and self-contained code exporter under 50KB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
